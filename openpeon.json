@@ -1,0 +1,206 @@
+{
+  "cesp_version": "1.0",
+  "name": "sc2_adjutant_kr",
+  "display_name": "테란 부관 (StarCraft II, 한국어)",
+  "version": "1.0.0",
+  "description": "StarCraft II Terran Adjutant (테란 부관) Korean announcer lines",
+  "author": {
+    "name": "heecheonkim",
+    "github": "hekkim"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "ko",
+  "tags": [
+    "gaming",
+    "starcraft",
+    "blizzard",
+    "korean",
+    "terran",
+    "announcer"
+  ],
+  "icon": "icon.png",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/AdjutantReceivingTransmission_KR.wav",
+          "label": "신호 수신 중.",
+          "sha256": "6cf030813e72f87c9a99ca053f8d27f855a862c003071662107e379a6a8eace3"
+        },
+        {
+          "file": "sounds/AdjutantGameResumed_KR.wav",
+          "label": "게임을 계속합니다.",
+          "sha256": "85527b607513a73ba8f1239871ee70a263de9a478b80d65986c51eb569e88087"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/AdjutantReceivingTransmission_KR.wav",
+          "label": "신호 수신 중.",
+          "sha256": "6cf030813e72f87c9a99ca053f8d27f855a862c003071662107e379a6a8eace3"
+        },
+        {
+          "file": "sounds/AdjutantGameResumed_KR.wav",
+          "label": "게임을 계속합니다.",
+          "sha256": "85527b607513a73ba8f1239871ee70a263de9a478b80d65986c51eb569e88087"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/AdjutantResearchComplete_KR.wav",
+          "label": "연구 완료.",
+          "sha256": "1e22ae2590ca7099c506093875e322f68989a84dc4c2af8ea5b05cd86916d252"
+        },
+        {
+          "file": "sounds/AdjutantUpgradeComplete_KR.wav",
+          "label": "업그레이드 완료.",
+          "sha256": "e4f17482db5b20baabe3de90df70493b163a417d5b6fe72b6e66ab01c9e783ad"
+        },
+        {
+          "file": "sounds/AdjutantAddonComplete_KR.wav",
+          "label": "부속 건물 완성.",
+          "sha256": "7520e498192957d2e4fed6067969995b71fbf04b461ec7e5823ddfd32e2bb9e7"
+        },
+        {
+          "file": "sounds/AdjutantCommandCenterUpgradeComplete_KR.wav",
+          "label": "사령부 업그레이드 완료.",
+          "sha256": "f46cfa20b0595c05d77ccea64f85cbc8ee4e81820051179d835d5aa863fcd0e6"
+        },
+        {
+          "file": "sounds/AdjutantSalvageComplete_KR.wav",
+          "label": "회수 작업 완료.",
+          "sha256": "f9aebc3fb27c10df678a26d721a166179de462d8ed45ff823245052eff4d76cf"
+        },
+        {
+          "file": "sounds/AdjutantThorRepairComplete_KR.wav",
+          "label": "토르 수리 완료.",
+          "sha256": "64953264f9c10ac26e49e3d1b54ffaca9542d99ad2b7cd983bbf4a775ae5fc35"
+        },
+        {
+          "file": "sounds/AdjutantNuclearMissileReady_KR.wav",
+          "label": "핵미사일이 준비되었습니다.",
+          "sha256": "90d8c933ff1a80e8ca458f8bdea1119f87b795fa504cbdf519fb57ff8b15606b"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/AdjutantConstructionInterrupted_KR.wav",
+          "label": "건설이 중단되었습니다.",
+          "sha256": "be328b87e1242c6416ee37020ba9399762d078c636b92654ead6fdcce52815ef"
+        },
+        {
+          "file": "sounds/AdjutantCantBuildThere_KR.wav",
+          "label": "건설할 수 없는 지역입니다.",
+          "sha256": "1373efbb66e0f3924f5044df87ee1f33fcd697d308a7e6b99412e31662cff74a"
+        },
+        {
+          "file": "sounds/AdjutantBaseUnderAttack_KR.wav",
+          "label": "기지가 공격받고 있습니다.",
+          "sha256": "580e828d3b7dced1c0c44a7435dab04afdef22f4b16dfe8afbee2d31146ed908"
+        },
+        {
+          "file": "sounds/AdjutantForcesUnderAttack_KR.wav",
+          "label": "아군이 공격받고 있습니다.",
+          "sha256": "8c9cae2024972ac2634abf784fcba73bc4796281d3c672d4ba267252973dcfd8"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/AdjutantGamePaused_KR.wav",
+          "label": "게임을 일시 정지합니다.",
+          "sha256": "393fb89908bb197993da4b68c9385f5578f8ee614e6decd6cc98253e6250b4ae"
+        },
+        {
+          "file": "sounds/AdjutantNuclearLaunchDetected_KR.wav",
+          "label": "핵 공격이 감지되었습니다.",
+          "sha256": "784286f2a91ccf37d2f1e078e988d27b11928e6da65b01cc5e04ee556118f092"
+        },
+        {
+          "file": "sounds/AdjutantScvUnderAttack_KR.wav",
+          "label": "건설로봇이 공격받고 있습니다.",
+          "sha256": "a2c39bdaa3a168093c3ee87bc3c56f87c635065d28a3c12582c60614e0d7590d"
+        },
+        {
+          "file": "sounds/AdjutantAllyUnderAttack_KR.wav",
+          "label": "동맹이 공격받고 있습니다.",
+          "sha256": "a9aead91b54006315b34dc610e8f09260f6b60237c121afcac4181232dc7516e"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/AdjutantNotEnoughMinerals_KR.wav",
+          "label": "광물이 부족합니다.",
+          "sha256": "01ce83094b905d5816da3d02a4385aba07b7773decc0bd1a4815182c5a5e4f27"
+        },
+        {
+          "file": "sounds/AdjutantNotEnoughGas_KR.wav",
+          "label": "베스핀 가스가 부족합니다.",
+          "sha256": "f760f88abff17108587ecf14bbe984ccd5e602b560801c24d87a6a65ca3dcbbb"
+        },
+        {
+          "file": "sounds/AdjutantNotEnoughSupply_KR.wav",
+          "label": "보급고가 부족합니다.",
+          "sha256": "53d9bae07584e65f151d017c87ee0958d299399d0f8057b7f606395986a4e7e7"
+        },
+        {
+          "file": "sounds/AdjutantNotEnoughEnergy_KR.wav",
+          "label": "에너지가 부족합니다.",
+          "sha256": "46cefd2faeca5a7b85a802b0c1b2a67786843be0cf72fd642fe56ef47698ed4e"
+        },
+        {
+          "file": "sounds/AdjutantMineralFieldDepleted_KR.wav",
+          "label": "광맥이 고갈되었습니다.",
+          "sha256": "a13b069c7e3da19e2c4f8aa538448fa3b01dae527e9913b4eeeb647f71566fb3"
+        },
+        {
+          "file": "sounds/AdjutantGeyserDepleted_KR.wav",
+          "label": "베스핀 간헐천이 고갈되었습니다.",
+          "sha256": "5169f66c656fe3a3e7f820ba8830fb51fa40173af76babb994d35dfe554ba0ca"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/AdjutantCantLandNow_KR.wav",
+          "label": "지금은 착륙할 수 없습니다.",
+          "sha256": "7585936968ba4bdff8b20d3afd01b54306116caef6f253d73c8daf0c109fed7c"
+        },
+        {
+          "file": "sounds/AdjutantCantLandThere_KR.wav",
+          "label": "그곳에는 착륙할 수 없습니다.",
+          "sha256": "46fd5e853c16f3a62f1b48fb4e3d2b0f10ee313c090b0f3326c876876d018f80"
+        },
+        {
+          "file": "sounds/AdjutantMustBuildOnGeyser_KR.wav",
+          "label": "베스핀 간헐천에 건설해야 합니다.",
+          "sha256": "c4d5c25794e75fb62f9b7a032420c31b195f9615c500a913b535337c0a020be7"
+        },
+        {
+          "file": "sounds/AdjutantAllyBaseUnderAttack_KR.wav",
+          "label": "동맹 기지가 공격받고 있습니다.",
+          "sha256": "e4c37596eb473921becac9cfbcd45d328bdaa5fe4ffd9ec7a368b7f834a943b1"
+        }
+      ]
+    }
+  },
+  "category_aliases": {
+    "greeting": "session.start",
+    "acknowledge": "task.acknowledge",
+    "complete": "task.complete",
+    "error": "task.error",
+    "permission": "input.required",
+    "resource_limit": "resource.limit",
+    "annoyed": "user.spam"
+  }
+}
